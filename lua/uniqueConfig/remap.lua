@@ -212,7 +212,9 @@ vim.keymap.set("v", "<S-Tab>", "<gv")
 vim.keymap.set("n", "<S-Tab>", "V<")
 
 vim.keymap.set("n", "<C-_>", "gcc", { remap = true })
+vim.keymap.set("n", "<C-/>", "gcc", { remap = true })
 vim.keymap.set("v", "<C-_>", "gcgv", { remap = true })
+vim.keymap.set("v", "<C-/>", "gcgv", { remap = true })
 
 vim.keymap.set("n", "<leader><leader>", ":so<CR>")
 
